@@ -1184,3 +1184,60 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+============================================================
+Freie Musik: 50 Lieder von FreePD.com, CC0 1.0 Universal (gemeinfrei)
+https://creativecommons.org/publicdomain/zero/1.0/
+Die Künstler haben auf alle Rechte verzichtet. Danke an sie!
+Für die App gekürzt und in der Lautstärke angeglichen.
+============================================================
+01  Fröhliche Ukulele  =  "Happy Whistling Ukulele"
+02  Ukulele-Lied  =  "Ukulele Song"
+03  Sonne in der Stadt  =  "City Sunshine", Kevin MacLeod
+04  Gute Laune  =  "Funshine", Kevin MacLeod
+05  Beschwingt  =  "Advertime"
+06  Regenbogen  =  "Connecting Rainbows", Kevin MacLeod
+07  Jazz mit Flöte  =  "Flutey Jazz", Kevin MacLeod
+08  Piña Colada  =  "Pina Colada", Alexander Nakarada
+09  Cumbia-Tanz  =  "Cumbish", Kevin MacLeod
+10  Sonniger Reggae  =  "Sunny Rasta", Alexander Nakarada
+11  Tarantella im Dorf  =  "Village Tarantella", Kevin MacLeod
+12  Nacht in Venedig  =  "Night in Venice", Kevin MacLeod
+13  Walzer für Naseem  =  "A Waltz For Naseem"
+14  Sonnenblumenfeld  =  "Champ de tournesol", Komiku
+15  Kleines Café  =  "Le Baguette", Alexander Nakarada
+16  Sonnenuntergang  =  "Martini Sunset"
+17  Schönes Klavierlied  =  "Lovely Piano Song"
+18  Klavier, Erinnerung  =  "Nostalgic Piano"
+19  Ruhige Ballade  =  "Relaxing Ballad", Alexander Nakarada
+20  Kalimba zum Träumen  =  "Kalimba Relaxation Music", Kevin MacLeod
+21  Romantisch  =  "Romantic Inspiration"
+22  Staunen  =  "Infinite Wonder", Kevin MacLeod
+23  Zauber im Garten  =  "Magic in the Garden", Rafael Krux
+24  Funk mit Schwung  =  "Funky Energy Loop", Kevin MacLeod
+25  Bollywood  =  "Bollywood Groove", Kevin MacLeod
+26  Boogie in der Stadt  =  "Downtown Boogie", Bryan Teoh
+27  Feuerwerk  =  "Fireworks", Alexander Nakarada
+28  Lässig  =  "Groovin", Brian Boyko
+29  Jam  =  "Be Jammin", Alexander Nakarada
+30  Immer weiter  =  "Gotta Keep On Movin", Bryan Teoh
+31  Party von früher  =  "Vintage Party"
+32  Heldenreise  =  "Heroic Adventure"
+33  Wilder Westen  =  "Del Rio Bravo", Kevin MacLeod
+34  Aufbruch  =  "Inspiration"
+35  Piratenland  =  "Land of Pirates", Alexander Nakarada
+36  Reise der Hoffnung  =  "Journey of Hope", Alexander Nakarada
+37  Abend in der Steppe  =  "Nomadic Sunset", Alexander Nakarada
+38  Swing auf dem Land  =  "Hillbilly Swing", Kevin MacLeod
+39  Banjo auf der Ranch  =  "Still Pickin", Kevin MacLeod
+40  Eiswagen  =  "Improved Ice Cream Truck", Kevin MacLeod
+41  Hüpfer  =  "Hippety Hop", Alexander Nakarada
+42  Stummfilm  =  "Barroom Ballet", Kevin MacLeod
+43  Kleiner Unfug  =  "Managing Mischief", Bryan Teoh
+44  Feine Familie  =  "Fancy Family", Rafael Krux
+45  Spaß im Wald  =  "Forest Frolic Loop", Kevin MacLeod
+46  Mein Riesenhase  =  "My Giant Bunny Friend", Bryan Teoh
+47  Küken im Frühling  =  "Spring Chicken", Bryan Teoh
+48  Klavier-Ragtime  =  "The Entertainer", Kevin MacLeod
+49  Frohe Weihnachten  =  "We Wish You a Merry Christmas"
+50  Weihnachtsschmuck  =  "Deck the Halls"
